@@ -1,0 +1,58 @@
+.iceland-regular {
+  font-family: "Iceland", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    font-family: Iceland
+}
+
+.scene-tablette {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../assets/img/tablette.png);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.indice-tablette {
+    display: block;
+    background-color: rgba(17, 0, 167, 0.85);
+    color: white;
+    border: 2px solid #2200ff;
+    border-radius: 8px;
+    padding: 30px;
+    position: absolute;
+    top: 30%;
+    left: 0;
+    right: 2100px;
+    margin: 0 auto;
+    max-width: 300px;
+    width: 90%;
+    height: 33.5%;
+    line-height: 25px;
+    font-size: 28px;
+}
+
+.lien-B-05 {
+    position: relative;
+    left: 400px;
+    top: 0px;
+    width: 30vw;
+    height: 23vh;
+    display: block;
+}
+
+.lien-B-04 {
+    position: relative;
+    left: 1375px;
+    bottom: 306px;
+    width: 30vw;
+    height: 23vh;
+    display: block;
+}
