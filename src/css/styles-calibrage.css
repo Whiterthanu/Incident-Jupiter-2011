@@ -1,0 +1,158 @@
+.iceland-regular {
+  font-family: "Iceland", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    font-family: Iceland
+}
+
+.scene-interieur-capsule {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../assets/img/interieur-capsule.png);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.scene-curseur {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../assets/img/terminal-calibrage.png);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.scene-échappée {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../assets/img/capsule-plage.png);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.consigne-12 {
+    background-color: rgba(78, 171, 78, 0.5);
+    border-bottom: 3px solid rgb(50, 138, 65);
+    color: white;
+    text-align: center;
+    padding: 12.5px 20px;
+    margin: -10px;
+    font-size: 22px;
+}
+
+.consigne-13 {
+    background-color: rgba(78, 171, 78, 0.5);
+    border-bottom: 3px solid rgb(50, 138, 65);
+    color: white;
+    text-align: center;
+    padding: 12.5px 20px;
+    margin: -10px;
+    font-size: 22px;
+}
+
+.rejouer {
+    margin: 0 auto;
+    margin-top: 75vh;
+    width: 2vw;
+    display: block;
+    background-color: rgb(38, 141, 52);
+    border: 2px rgb(0, 255, 34) solid;
+    border-radius: 5px;
+    padding: 7.5px;
+    color: white;
+    text-decoration: none;
+}
+
+.rejouer:hover {
+    text-decoration: underline;
+    background-color: rgb(38, 161, 104);
+}
+
+.boite-curseur {
+    display: block;
+    background-color: rgba(17, 0, 167, 0.25);
+    color: white;
+    border: 2px solid #1b00b3;
+    border-radius: 40px;
+    padding: 15px 30px 30px 30px;
+    position: absolute;
+    top: 12%;
+    left: 10%;
+    width: 75%;
+    height: 50%;
+    font-size: 20px;
+}
+
+.text-margin {
+    margin-top: 0.5%;
+    margin-bottom: 1%;
+}
+
+.curseurs {
+    width: 100%;
+}
+
+.numéros {
+    margin-top: -0.5%;
+    margin-bottom: 3%;
+    word-spacing: 1117.5%;
+}
+
+.zone-text {
+    background-color: rgb(61, 61, 61);
+    border: rgb(0, 217, 255) solid;
+    border-radius: 5px;
+    color: rgb(0, 217, 255);
+}
+
+.btn-vérifier {
+    background-color: rgb(0, 0, 0);
+    border: rgb(17, 0, 255) solid;
+    border-radius: 5px;
+    color: rgb(0, 4, 255);
+}
+
+.btn-vérifier:hover {
+    text-decoration: underline;
+    color: rgb(0, 140, 255);
+    border: rgb(0, 140, 255) solid;
+}
+
+.lien-calibrage {
+    position: relative;
+    left: 40%;
+    top: 740px;
+    width: 47.5vw;
+    height: 35vh;
+    display: block;
+}
+
+.lien-retourne-calibrage {
+    position: absolute;
+    left: 48.25%;
+    top: 89%;
+    width: 3vw;
+    height: 9vh;
+    display: block;
+}
+
+.fleche-bas {
+    width: 100px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 45.5%;
+}

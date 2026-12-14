@@ -1,0 +1,40 @@
+.iceland-regular {
+  font-family: "Iceland", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    font-family: Iceland
+}
+
+.scene-B-05 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../assets/img/salle-B-05.png);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.consigne-5 {
+    background-color: rgba(78, 171, 78, 0.5);
+    border-bottom: 3px solid rgb(50, 138, 65);
+    color: white;
+    text-align: center;
+    padding: 12.5px 20px;
+    margin: -10px;
+    font-size: 25px;
+}
+
+.lien-audio {
+    position: relative;
+    left: 850px;
+    top: 350px;
+    width: 30vw;
+    height: 45vh;
+    display: block;
+}
