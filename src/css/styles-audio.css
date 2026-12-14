@@ -1,0 +1,72 @@
+.iceland-regular {
+  font-family: "Iceland", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+    font-family: Iceland
+}
+
+.scene-audio {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../assets/img/audio.png);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.scene-papier {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(../../assets/img/papier.png);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.consigne-6 {
+    background-color: rgba(17, 0, 167, 0.5);
+    border: 3px solid #2200ff;
+    color: white;
+    text-align: center;
+    padding: 12.5px 20px;
+    margin: -10px;
+    font-size: 25px;
+    position: absolute;
+    top: 71.25%;
+    left: 0;
+    right: 1000px;
+    width: 520px;
+    font-size: 36px;
+}
+
+.controls-1 {
+    position: relative;
+    width: 9%;
+    top: 255px;
+    left: 58%;
+}
+
+.controls-2 {
+    position: relative;
+    width: 9%;
+    top: 235px;
+    left: 57.5%;
+}
+
+.lien-papier {
+    position: relative;
+    left: 2300px;
+    top: 1105px;
+    width: 7.5vw;
+    height: 10vh;
+    display: block;
+}
