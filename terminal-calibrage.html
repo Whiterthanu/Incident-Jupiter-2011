@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capsule B</title>
+    <link rel="stylesheet" href="./src/css/styles-calibrage.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Iceland&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <div class="scene-curseur"></div>
+        <a href="./bouton-B.html" class="lien-retourne-calibrage"></a>
+        <img src="./assets/img/fleche-bas.png" class="fleche-bas" alt="fleche-bas">
+        <div class="boite-curseur">
+            <form action="./navette-échappée.html">
+
+            <h2 class="text-margin">CALIBRATION DES PROPULSEURS</h2>
+
+            <label for="puissance">Avant gauche</label><br>
+            <input type="range" id="puissance" class="curseurs" min="1" max="9" value="4">
+            <p class="numéros">1 2 3 4 5 6 7 8 9</p><br>
+
+            <label for="puissance-2">Avant droite</label><br>
+            <input type="range" id="puissance-2" class="curseurs" min="1" max="9" value="4">
+            <p class="numéros">1 2 3 4 5 6 7 8 9</p><br>
+
+            <label for="puissance-3">Arrière gauche</label><br>
+            <input type="range" id="puissance-3" class="curseurs" min="1" max="9" value="4">
+            <p class="numéros">1 2 3 4 5 6 7 8 9</p><br>
+
+            <label for="puissance-4">Arrière droite</label><br>
+            <input type="range" id="puissance-4" class="curseurs" min="1" max="9" value="4">
+            <p class="numéros">1 2 3 4 5 6 7 8 9</p><br>
+
+            <h3 class="text-margin">PUISSANCE TOTALE REQUISE : 20 UNITÉS</h3>
+
+            <input type="text" class="zone-text" placeholder="0-0-0-0" pattern="4-7-6-3" required>
+            <button type="submit" class="btn-vérifier">VÉRIFIER</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
